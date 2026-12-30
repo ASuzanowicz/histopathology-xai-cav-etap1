@@ -1,0 +1,22 @@
+{
+  "pair_name": "positive_control_cell_size",
+  "activation": "sigmoid",
+  "seed": 42,
+  "concept_split": {
+    "train": 160,
+    "val": 40
+  },
+  "probe_train_acc_pct": 100.0,
+  "probe_val_acc_pct": 100.0,
+  "target_test_used": "150/150",
+  "mean_p_cav_on_test_target": 1.0,
+  "mean_p_cav_on_test_other": 0.0,
+  "tcav_q_pct": 100.0,
+  "mean_cos_grad_delta_vc": 0.3532,
+  "head_subspace_rank": 32,
+  "theoretical_cos_max": 0.4849,
+  "relative_cos_to_max": 0.7283,
+  "perm_cos_mean": 0.0001,
+  "empirical_p_value": 0.009901,
+  "plot_path": "logs\\cav_positive_control_cell_size.png"
+}

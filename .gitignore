@@ -1,0 +1,21 @@
+# Środowisko wirtualne i pamięć podręczna Pythona
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Konfiguracja IDE
+.idea/
+.vscode/
+
+# Wygenerowane obrazy PNG oraz binarne wagi modelu (odtwarzalne z config.json, seed=42)
+datasets/
+models/
+*.pth
+*.pt
+
+# Tymczasowe pliki porównawcze i systemowe
+logs/eval_only_*.json
+logs/*_tanh_check*
+.DS_Store
+Thumbs.db

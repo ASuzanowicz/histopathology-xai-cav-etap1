@@ -1,0 +1,70 @@
+{
+  "experiment_name": "Stage1_baseline_simple_cells",
+  "seed": 42,
+  "paths": {
+    "datasets_dir": "datasets",
+    "models_dir": "models",
+    "logs_dir": "logs",
+    "best_model_name": "custom_cnn_best.pth"
+  },
+  "generator": {
+    "image_size": 128,
+    "global_margin_px": 14.0,
+    "background_rgb": [245, 130, 195],
+    "hematoxylin_rgb": [75, 25, 105],
+    "poisson_lambda": 40.0,
+    "splits_per_class": {
+      "train": 700,
+      "val": 150,
+      "test": 150
+    },
+    "concept_count_per_set": 100,
+    "classes": [
+      {
+        "name": "class_0_healthy",
+        "mean_radius": 3.5,
+        "std_radius": 0.5
+      },
+      {
+        "name": "class_1_tumor",
+        "mean_radius": 7.5,
+        "std_radius": 0.8
+      }
+    ],
+    "concept_pair": {
+      "pair_name": "positive_control_cell_size",
+      "negative": {
+        "name": "concept_small_cells",
+        "mean_radius": 3.0,
+        "std_radius": 0.4
+      },
+      "positive": {
+        "name": "concept_large_cells",
+        "mean_radius": 8.0,
+        "std_radius": 0.7
+      }
+    }
+  },
+  "model": {
+    "conv_channels": [32, 64, 128, 64],
+    "mlp_dim": 32,
+    "dropout_p": 0.3
+  },
+  "training": {
+    "batch_size": 32,
+    "learning_rate": 0.0005,
+    "weight_decay": 0.0001,
+    "max_epochs": 30,
+    "min_epochs": 8,
+    "patience": 5
+  },
+  "cav": {
+    "activation": "sigmoid",
+    "target_class_index": 1,
+    "train_ratio": 0.8,
+    "probe_epochs": 450,
+    "probe_lr": 0.005,
+    "probe_weight_decay": 0.01,
+    "num_permutations": 100
+  }
+}

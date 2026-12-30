@@ -1,0 +1,28 @@
+{
+  "seed": 42,
+  "device": "cuda",
+  "best_epoch": 13,
+  "best_val_loss": 0.0,
+  "best_model_path": "models\\custom_cnn_best.pth",
+  "num_test_samples": 300,
+  "class_names": [
+    "class_0_healthy",
+    "class_1_tumor"
+  ],
+  "test_loss": 0.0,
+  "test_acc_pct": 100.0,
+  "positive_class": "class_1_tumor",
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1_score": 1.0,
+  "confusion_matrix": [
+    [
+      150,
+      0
+    ],
+    [
+      0,
+      150
+    ]
+  ]
+}
